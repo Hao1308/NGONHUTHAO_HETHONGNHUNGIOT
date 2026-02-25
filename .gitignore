@@ -1,0 +1,7 @@
+**/Debug/
+**/Release/
+**/build/
+**/.metadata/
+**/.settings/
+**/*.launch
+**/*.log
